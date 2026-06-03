@@ -1,0 +1,20 @@
+server:
+  host: "localhost"
+  port: 8819
+
+embedder:
+  api_key: ""  # 从 .env 文件 EMBEDDER_API_KEY 加载
+  model: "ep-20260528123230-z72hf"
+  dimension: 2048
+
+milvus:
+  address: "127.0.0.1:19530"
+  collection: "oncallagent"
+  dbname: "OnCallAgent"
+openai:
+  api_key: ""  # 从 .env 文件 OPENAI_API_KEY 加载
+  model: "deepseek-chat"
+  api_base: "https://api.deepseek.com"
+
+prometheus:
+  url: "http://localhost:9090"
